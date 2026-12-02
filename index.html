@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="description"
+content="Sitio educativo de seguridad vial para Villa Victoria, Estado de México.">
+
+<title>CECYTO VIAL | Villa Victoria</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+MENÚ DE NAVEGACIÓN
+========================================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#" data-page="home">
+
+<i class="bi bi-signpost-split-fill me-2"></i>
+CECYTO VIAL
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarContent">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarContent">
+
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+<li class="nav-item">
+<a class="nav-link" href="impacto.html">
+Impacto
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-page="home">
+Inicio
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-page="topics">
+Información vial
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-page="about">
+Villa Victoria
+</a>
+</li>
+
+<li class="nav-item">
+
+<button class="btn btn-sm btn-outline-light ms-lg-2"
+id="accountButton">
+
+Iniciar sesión
+
+</button>
+
+</li>
+
+<li class="nav-item">
+
+<button class="btn btn-sm btn-light text-dark"
+id="logoutButton" hidden>
+
+Salir
+
+</button>
+
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<main>
+
+<!-- =========================================
+BIENVENIDA
+========================================= -->
+
+<section id="welcomeView" class="view">
+
+<div class="container py-5">
+
+<div class="welcome-card mx-auto text-center">
+
+<div class="traffic-icon mx-auto mb-3">
+
+<i class="bi bi-car-front-fill"></i>
+
+</div>
+
+<p class="eyebrow">CECyTEM · Villa Victoria</p>
+
+<h1 class="display-5 fw-bold">
+
+¡Bienvenido(a) a <span>CECYTO VIAL!</span>
+
+</h1>
+
+<p class="lead mx-auto">
+
+Conoce lo más importante de la movilidad vial.
+Conoce las señales, las reglas y las medidas para prevenir
+accidentes viales en nuestro municipio.
+
+</p>
+
+<div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+
+<button class="btn btn-primary btn-lg"
+data-page="topics">
+
+Explorar información
+
+<i class="bi bi-arrow-right ms-1"></i>
+
+</button>
+
+<button class="btn btn-outline-secondary btn-lg"
+id="welcomeLogin">
+
+Crear cuenta / Iniciar sesión
+
+</button>
+
+</div>
+
+<p class="small text-secondary mt-4 mb-0">
+
+Sitio escolar informativo. No sustituye las indicaciones de las autoridades.
+
+</p>
+
+</div>
+
+
+<!-- GALERÍA -->
+
+<section class="container py-5" id="galeria">
+
+<div class="section-heading text-center mb-4">
+
+<p class="eyebrow">Galería visual</p>
+
+</div>
+
+<div class="row g-3">
+
+<div class="col-6 col-md-4">
+<img src="Escapada-de-finde-a-Villa-Victoria-PORTADA-1.png"
+class="img-fluid rounded-4 galeria-img"
+alt="Reglamento vial">
+</div>
+
+<div class="col-6 col-md-4">
+<img src="IMG_1d6d3e79-c8a4-4f46-b791-cd0b17674ffd.jpg"
+class="img-fluid rounded-4 galeria-img"
+alt="Cruces peatonales">
+</div>
+
+<div class="col-6 col-md-4">
+<img src="IMG_3b013dd0-3038-44f8-a425-242324ef10bb.jpg"
+class="img-fluid rounded-4 galeria-img"
+alt="Multas de tránsito">
+</div>
+
+<div class="col-6 col-md-4">
+<img src="IMG_5b5cc7d4-f074-4e47-a985-37e31e6d115c.jpg"
+class="img-fluid rounded-4 galeria-img"
+alt="Señalamientos viales">
+</div>
+
+<div class="col-6 col-md-4">
+<img src="IMG_a4a6d3e5-9430-4bad-8fb6-52c02e5d7683.jpg"
+class="img-fluid rounded-4 galeria-img"
+alt="Prevención de accidentes">
+</div>
+
+<div class="col-6 col-md-4">
+<img src="IMG_cf7980c2-bf3e-49ee-b0ec-485c92e5e137.jpg"
+class="img-fluid rounded-4 galeria-img"
+alt="Prevención vial">
+</div>
+
+<div class="col-6 col-md-4">
+<img src="Screenshot_20261027-095934_Drive.jpg"
+class="img-fluid rounded-4 galeria-img"
+alt="Prevención vial">
+</div>
+
+</div>
+</section>
+
+</div>
+</section>
+
+
+<!-- =========================================
+INICIO PRINCIPAL
+========================================= -->
+
+<section id="homeView" class="view" hidden>
+
+<header class="hero">
+
+<div class="container py-5">
+
+<div class="row align-items-center g-4">
+
+<div class="col-lg-7">
+
+<span class="hero-label">
+
+<i class="bi bi-shield-check me-2"></i>
+Seguridad vial para todos
+
+</span>
+
+<h1 class="display-4 fw-bold mt-3">
+
+La seguridad vial <span>comienza contigo.</span>
+
+</h1>
+
+<p class="lead">
+
+Información sencilla para peatones, ciclistas,
+motociclistas y conductores de Villa Victoria,
+Estado de México.
+
+</p>
+
+<button class="btn btn-primary btn-lg mt-2"
+data-page="topics">
+
+Conoce los temas
+
+<i class="bi bi-arrow-right ms-1"></i>
+
+</button>
+
+</div>
+
+<div class="col-lg-5 text-center">
+
+<img src="image.png"
+class="img-fluid rounded-4 inicio-img"
+alt="CECYTO Vial">
+
+</div>
+
+</div>
+</div>
+</header>
+
+
+<section class="container py-5">
+
+<div class="section-heading text-center mb-4">
+
+<h2>Explora la información vial</h2>
+
+<p class="text-secondary">
+
+Selecciona un tema para aprender recomendaciones prácticas.
+
+</p>
+
+</div>
+
+<div id="topicCards" class="row g-4"></div>
+
+</section>
+
+
+<section class="quick-tip py-5">
+
+<div class="container d-md-flex align-items-center justify-content-between gap-4">
+
+<div>
+
+<p class="eyebrow mb-1">Consejo del día</p>
+
+<h2 class="h3 mb-2">
+
+Baja la velocidad y mantén la atención.
+
+</h2>
+
+<p class="mb-md-0">
+
+Unos segundos de precaución pueden evitar un accidente.
+
+</p>
+
+</div>
+
+<button class="btn btn-outline-dark mt-3 mt-md-0"
+data-page="quiz">
+
+Pon a prueba tus conocimientos
+
+<i class="bi bi-check2-circle ms-1"></i>
+
+</button>
+
+</div>
+</section>
+
+</section>
+
+
+<!-- =========================================
+TEMAS DE SEGURIDAD VIAL
+========================================= -->
+
+<section id="topicsView" class="view" hidden>
+
+<div class="container py-5">
+
+<button class="btn btn-link back-link px-0"
+data-page="home">
+
+<i class="bi bi-arrow-left"></i>
+Volver al inicio
+
+</button>
+
+<div class="row align-items-center mb-4">
+
+<div class="col-md-7">
+
+<h1 class="section-title">
+Temas de seguridad vial
+</h1>
+
+<p class="text-secondary mb-4">
+
+Consulta nuestros seis apartados de CECYTO Vial.
+
+</p>
+
+</div>
+
+<div class="col-md-5 text-center">
+
+<img src="Jaguar CECyTEM en cruce seguro.png"
+class="img-fluid rounded-4 inicio-img"
+alt="Jaguar CECyTEM de seguridad vial">
+
+</div>
+
+</div>
+
+<div id="allTopicCards" class="row g-4"></div>
+
+</div>
+</section>
+
+
+<!-- =========================================
+DETALLE DE LOS TEMAS
+========================================= -->
+
+<section id="detailView" class="view" hidden>
+
+<div class="container py-5">
+
+<button class="btn btn-link back-link px-0"
+data-page="topics">
+
+<i class="bi bi-arrow-left"></i>
+Todos los temas
+
+</button>
+
+<article id="detailContent" class="detail-card mt-3"></article>
+
+</div>
+</section>
+
+
+<!-- =========================================
+VILLA VICTORIA
+========================================= -->
+
+<section id="aboutView" class="view" hidden>
+
+<div class="container py-5">
+
+<p class="eyebrow">Nuestro municipio</p>
+
+<h1 class="section-title">
+Villa Victoria, Estado de México
+</h1>
+
+<div class="row g-4 mt-1">
+
+<div class="col-lg-7">
+
+<div class="content-card h-100">
+
+<h2 class="h4">
+
+<i class="bi bi-geo-alt-fill text-primary me-2"></i>
+¿Qué debemos conocer?
+
+</h2>
+
+<p>
+
+Villa Victoria es uno de los municipios del Estado de México.
+Su territorio combina localidades, zonas de cultivo,
+elevaciones y cuerpos de agua.
+La presa Villa Victoria forma parte del sistema hidráulico Cutzamala.
+
+</p>
+
+<p>
+
+En un municipio con zonas urbanas y rurales,
+la seguridad vial requiere atención tanto en las calles
+de la cabecera municipal como en caminos y carreteras
+que conectan las comunidades.
+
+</p>
+
+<h3 class="h5 mt-4">
+
+Recomendaciones para nuestra comunidad
+
+</h3>
+
+<ul class="check-list">
+
+<li>Camina por la banqueta cuando exista y cruza en lugares visibles.</li>
+
+<li>Reduce la velocidad al pasar por escuelas, plazas, mercados y zonas habitadas.</li>
+
+<li>Respeta las señales, los límites de velocidad y las indicaciones de las autoridades.</li>
+
+<li>Si conduces, evita usar el celular y nunca manejes bajo los efectos del alcohol.</li>
+
+<li>En caminos con poca iluminación, aumenta la precaución y hazte visible.</li>
+
+</ul>
+
+<img src="Escapada-de-finde-a-Villa-Victoria-PORTADA-1.png"
+class="img-fluid rounded-4 inicio-img"
+alt="Villa Victoria">
+
+</div>
+</div>
+
+
+<div class="col-lg-5">
+
+<div class="fact-card mb-4">
+
+<img src="mapa.png"
+class="img-fluid rounded-4 inicio-img"
+alt="Mapa de Villa Victoria">
+
+<span class="fact-number">424.03 km²</span>
+
+<p>
+
+Extensión territorial reportada en el portal municipal.
+
+</p>
+
+</div>
+
+
+<div class="content-card">
+
+<h2 class="h5">Dato histórico</h2>
+
+<p>
+
+El portal municipal explica que el pueblo recibió
+el nombre de Villa Victoria en 1882.
+
+</p>
+
+<a href="https://villavictoria.edomex.gob.mx/extension"
+target="_blank" rel="noopener">
+
+Consultar fuente municipal
+
+<i class="bi bi-box-arrow-up-right"></i>
+
+</a>
+
+</div>
+
+</div>
+</div>
+
+
+<div class="content-card mt-4">
+
+<h2 class="h4">Fuentes oficiales y consulta</h2>
+
+<ul class="source-list">
+
+<li>
+
+<a href="https://villavictoria.edomex.gob.mx/"
+target="_blank" rel="noopener">
+
+H. Ayuntamiento de Villa Victoria
+
+</a>
+
+— información y servicios municipales.
+
+</li>
+
+<li>
+
+<a href="https://villavictoria.edomex.gob.mx/normatec"
+target="_blank" rel="noopener">
+
+Normateca municipal
+
+</a>
+
+— Bando Municipal y documentos normativos.
+
+</li>
+
+<li>
+
+<a href="https://infracciones.ssedomex.gob.mx/"
+target="_blank" rel="noopener">
+
+Secretaría de Seguridad del Estado de México
+
+</a>
+
+— consulta de infracciones e información vial.
+
+</li>
+
+</ul>
+
+<p class="small text-secondary mb-0">
+
+Las multas y disposiciones pueden cambiar.
+Consulta siempre la normativa vigente y las fuentes oficiales.
+
+</p>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- =========================================
+CUESTIONARIO
+========================================= -->
+
+<section id="quizView" class="view" hidden>
+
+<div class="container py-5">
+
+<p class="eyebrow">Aprende jugando</p>
+
+<h1 class="section-title">Mini cuestionario vial</h1>
+
+<p class="text-secondary">
+
+Elige una respuesta para cada pregunta y revisa tu resultado.
+
+</p>
+
+<form id="quizForm" class="quiz-card">
+
+
+<fieldset class="mb-4">
+
+<legend>1. ¿Qué debes hacer ante una señal de ALTO?</legend>
+
+<label class="quiz-option">
+<input type="radio" name="q1" value="a">
+Acelerar para pasar rápido
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q1" value="b">
+Detenerte por completo y avanzar cuando sea seguro
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q1" value="c">
+Mirar solo hacia un lado
+</label>
+
+</fieldset>
+
+
+<fieldset class="mb-4">
+
+<legend>2. Mientras conduces, ¿puedes revisar mensajes en el celular?</legend>
+
+<label class="quiz-option">
+<input type="radio" name="q2" value="a">
+Sí, si es rápido
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q2" value="b">
+Sí, en los cruces
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q2" value="c">
+No, debes mantener la atención en el camino
+</label>
+
+</fieldset>
+
+
+<fieldset class="mb-4">
+
+<legend>3. ¿Dónde es más seguro cruzar una calle?</legend>
+
+<label class="quiz-option">
+<input type="radio" name="q3" value="a">
+En un sitio visible y señalado, verificando ambos sentidos
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q3" value="b">
+Entre vehículos estacionados
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q3" value="c">
+En cualquier lugar sin mirar
+</label>
+
+</fieldset>
+
+
+<fieldset class="mb-4">
+
+<legend>4. ¿Cuál es el objetivo principal del reglamento de tránsito?</legend>
+
+<label class="quiz-option">
+<input type="radio" name="q4" value="a">
+Aumentar la velocidad de los vehículos.
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q4" value="b">
+Establecer reglas para proteger la vida y mantener el orden vial.
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q4" value="c">
+Permitir que los conductores circulen sin restricciones.
+</label>
+
+</fieldset>
+
+
+<fieldset class="mb-4">
+
+<legend>5. ¿Qué debes hacer al acercarte a una escuela o mercado en Villa Victoria?</legend>
+
+<label class="quiz-option">
+<input type="radio" name="q5" value="a">
+Reducir la velocidad.
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q5" value="b">
+Acelerar para pasar rápidamente.
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="q5" value="c">
+Ignorar a los peatones.
+</label>
+
+</fieldset>
+
+
+<button class="btn btn-primary" type="submit">
+
+Ver resultado
+
+</button>
+
+<button type="button"
+class="btn btn-primary"
+onclick="imprimirTarjeta()">
+
+<i class="bi bi-printer-fill"></i>
+Imprimir tarjeta
+
+</button>
+
+
+<div id="quizResult" class="mt-3" aria-live="polite"></div>
+
+
+<!-- RECONOCIMIENTO -->
+
+<div id="reconocimiento" class="reconocimiento" hidden>
+
+<div class="reconocimiento-contenido">
+
+<div class="reconocimiento-icono">
+
+<i class="bi bi-award-fill"></i>
+
+</div>
+
+<h2>¡FELICIDADES!</h2>
+
+<h3>RECONOCIMIENTO</h3>
+
+<p class="reconocimiento-texto">
+
+Se otorga el presente reconocimiento a:
+
+</p>
+
+<h2 id="nombreReconocimiento" class="nombre-participante">
+
+Nombre del participante
+
+</h2>
+
+<p>
+
+Por haber aprobado satisfactoriamente el cuestionario
+de conocimientos sobre seguridad vial del proyecto:
+
+</p>
+
+<h3 class="nombre-proyecto">CECYTO VIAL</h3>
+
+<p>
+
+Demostrando sus conocimientos sobre el reglamento
+de tránsito, señalamientos, prevención de accidentes
+y seguridad ciudadana.
+
+</p>
+
+<div class="calificacion-reconocimiento">
+
+<span>Calificación obtenida:</span>
+
+<strong id="calificacionReconocimiento">100%</strong>
+
+</div>
+
+<p class="fecha-reconocimiento">
+
+Fecha: <span id="fechaReconocimiento"></span>
+
+</p>
+
+</div>
+
+<button onclick="imprimirReconocimiento()"
+class="btn btn-primary mt-3 no-imprimir">
+
+<i class="bi bi-printer-fill"></i>
+Imprimir reconocimiento
+
+</button>
+
+</div>
+
+</form>
+</div>
+</section>
+
+
+<!-- =========================================
+INICIO DE SESIÓN Y REGISTRO
+========================================= -->
+
+<section id="accountView" class="view" hidden>
+
+<div class="container py-5">
+
+<div class="account-card mx-auto">
+
+<button class="btn btn-link back-link px-0"
+data-page="welcome">
+
+<i class="bi bi-arrow-left"></i>
+Volver
+
+</button>
+
+
+<div class="text-center mb-4">
+<h1 class="h2 mt-3" id="accountTitle">
+
+Iniciar sesión
+
+</h1>
+
+<p class="text-secondary">
+
+Accede al sitio educativo CECYTO VIAL.
+
+</p>
+
+</div>
+
+
+<div class="btn-group w-100 mb-4"
+role="group">
+
+<button class="btn btn-outline-primary active"
+id="loginTab" type="button">
+
+Iniciar sesión
+
+</button>
+
+<button class="btn btn-outline-primary"
+id="registerTab" type="button">
+
+Crear cuenta
+
+</button>
+
+</div>
+
+
+<form id="accountForm">
+
+<div class="mb-3" id="nameGroup" hidden>
+
+<label for="userName" class="form-label">
+
+Nombre
+
+</label>
+
+<input class="form-control"
+id="userName"
+autocomplete="name"
+placeholder="Escribe tu nombre">
+
+</div>
+
+
+<div class="mb-3">
+
+<label for="userEmail" class="form-label">
+
+Correo electrónico
+
+</label>
+
+<input class="form-control"
+type="email"
+id="userEmail"
+required
+autocomplete="email"
+placeholder="nombre@correo.com">
+
+</div>
+
+
+<div class="mb-3">
+
+<label for="userPassword" class="form-label">
+
+Contraseña
+
+</label>
+
+<input class="form-control"
+type="password"
+id="userPassword"
+required
+minlength="4"
+autocomplete="current-password"
+placeholder="Mínimo 4 caracteres">
+
+</div>
+
+
+<button class="btn btn-primary w-100"
+type="submit"
+id="accountSubmit">
+
+Entrar
+
+</button>
+
+
+<div id="accountMessage"
+class="mt-3"
+aria-live="polite"></div>
+
+
+
+
+</form>
+
+</div>
+</div>
+</section>
+
+</main>
+
+
+<!-- =========================================
+PIE DE PÁGINA
+========================================= -->
+
+<footer class="site-footer">
+
+<div class="container py-4 d-flex flex-column flex-md-row justify-content-between gap-2">
+
+<div>
+
+<strong>CECYTO VIAL</strong>
+
+<div class="small">CECyTEM Villa Victoria</div>
+
+</div>
+
+<div class="small">
+
+Promoviendo una movilidad responsable y segura.
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =========================================
+ARCHIVOS JAVASCRIPT
+========================================= -->
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Configuración de Supabase -->
+<script src="supabase.js"></script>
+
+<!-- JavaScript principal -->
+<script src="script.js"></script>
+</body>
+</html>
